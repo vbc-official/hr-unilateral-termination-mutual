@@ -1,0 +1,17 @@
+{
+  "name": "hr-unilateral-termination-mutual",
+  "displayName": "Chấm dứt HĐLĐ đơn phương và Thỏa thuận thanh lý hợp đồng",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/hr-unilateral-termination-mutual",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Chấm dứt HĐLĐ đơn phương và Thỏa thuận thanh lý hợp đồng - thực hiện chấm dứt HĐLĐ đơn phương đúng căn cứ và thời hạn báo trước theo Bộ luật Lao động 2019 | AI Skill Nhân sự & BHXH",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill hr-unilateral-termination-mutual cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho hr-unilateral-termination-mutual"
+  ]
+}
